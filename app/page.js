@@ -4,6 +4,7 @@ import { ArrowRight, Calendar, Clock, LinkIcon } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import Testimonials from "@/components/testimonials";
+import HeroShowcase from "@/components/hero-showcase";
 
 const features = [
   {
@@ -48,9 +49,9 @@ export default function Home() {
        <div className="flex flex-col lg:flex-row items-center justify-between gap-12 mb-24">
         <div className="lg:w-1/2">
           <h1 className="text-7xl font-extrabold pb-6 text-blue-900">Simplify Your Scheduling</h1>
-          <p className="text-xl text-grey-600 mb-10">
+          <p className="text-xl text-gray-600 mb-10">
             Callendric helps you manage your time effectively.
-            Create events, set availaibility, and let others book time with you seamlessly.
+            Create events, set availability, and let others book time with you seamlessly.
           </p>
           <Link href='/dashboard'>
           <Button size="lg" className="text-lg bg-blue-500 hover:bg-blue-600" >
@@ -63,14 +64,19 @@ export default function Home() {
        <div className="relative w-full max-w-md aspect-square">
          <Image
         src="/posternobg.png"
-        alt="Illustration"
-        layout="fill"
-        objectFit="contain"
+        alt="Callendric Scheduling Illustration"
+        fill
+        className="object-contain"
+        priority
         />
 
        </div>
        
        </div>
+      </div>
+
+      <div className="mb-24">
+        <HeroShowcase />
       </div>
 
       <div className="mb-24">

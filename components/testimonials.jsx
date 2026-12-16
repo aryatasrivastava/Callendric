@@ -33,8 +33,7 @@ import React from 'react'
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from './ui/carousel';
 import { Card, CardContent } from './ui/card';
 import Autoplay from 'embla-carousel-autoplay';
-import { Avatar } from '@radix-ui/react-avatar';
-import { AvatarFallback, AvatarImage } from './ui/avatar';
+import { Avatar, AvatarFallback, AvatarImage } from './ui/avatar';
 
 const Testimonials = () => {
   return (
@@ -67,8 +66,8 @@ const Testimonials = () => {
                       <AvatarFallback>{testimonial.name.split(" ").map((n)=>n[0]).join("")}</AvatarFallback>
                     </Avatar>
                     <div>
-                        <p className="font-semibold text-center">{testimonial.name}</p>
-                        <p className="text-sm text-gray-500 text-center">{testimonial.role}</p>
+                        <p className="font-semibold text-left">{testimonial.name}</p>
+                        <p className="text-sm text-gray-500 text-left">{testimonial.role}</p>
                     </div>
                  </div>
                 </CardContent>
